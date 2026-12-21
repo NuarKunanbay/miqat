@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF8F3">
+<title>MIQAT — часы с циферблатом Мекки</title>
+<meta name="description" content="Носи частичку Аль-Харама всегда с собой. Часы MIQAT с циферблатом, как у часов на башне над Каабой. 64 990 ₸.">
+<meta property="og:title" content="MIQAT — носи частичку Аль-Харама всегда с собой">
+<meta property="og:description" content="Часы с циферблатом, как у часов на башне над Каабой. Первая партия — 100 штук.">
+<meta property="og:image" content="img/ai/hero-wide.jpg">
+<link rel="icon" href="img/5-box-lid.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0B5137;--green-deep:#073826;--gold:#B8913A;--gold-l:#E4CF96;--paper:#FAF8F3;--card:#fff;--ink:#1C211E;--muted:#646B66;--line:#E7E2D6;--wa:#1FAF57;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.5;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(250,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:.34em;color:var(--green);text-decoration:none}
+.hwa{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;font-size:14px;font-weight:600;text-decoration:none;color:var(--green)}
+
+/* storefront */
+.store{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 56px;padding:32px 20px 56px;align-items:start}
+.tagline{grid-column:1/-1;font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,34px);line-height:1.15;color:var(--green);margin-bottom:18px}
+.tagline em{font-style:italic;color:var(--gold)}
+
+.gallery{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;background:#EDE7DA;aspect-ratio:4/5}
+.slides::-webkit-scrollbar{display:none}
+.slides>*{flex:0 0 100%;scroll-snap-align:start;width:100%;height:100%;object-fit:cover}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.85);cursor:pointer;font-size:18px;display:grid;place-items:center}
+.nav.prev{left:12px}.nav.next{right:12px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#CFC7B5;transition:width .2s,background .2s}
+.dots i.on{width:18px;border-radius:3px;background:var(--green)}
+.thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:12px}
+.thumbs button{padding:0;border:1.5px solid transparent;border-radius:10px;overflow:hidden;aspect-ratio:1;cursor:pointer;background:#EDE7DA}
+.thumbs button.on{border-color:var(--green)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+
+.info{position:static}
+/* desktop: square gallery sized so tagline + photo + thumbs fit one screen, no inner scrolling */
+@media (min-width:861px){ .gallery{max-width:min(100%,calc(100vh - 330px));min-width:420px} .slides{aspect-ratio:1/1} }
+.kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,4vw,44px);line-height:1.05;margin:6px 0 10px}
+.lead{color:var(--muted);font-size:16px}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin:22px 0 2px}
+.price b{font-size:32px;font-weight:700;letter-spacing:-.01em}
+.price s{color:var(--muted)}
+.price .tag{font-size:12px;font-weight:700;color:#fff;background:#B0412E;padding:3px 8px;border-radius:6px}
+.split{font-size:13px;color:var(--muted)}
+.opt{margin-top:24px}
+.opt-l{font-size:14px;font-weight:600;margin-bottom:10px}
+.opt-l span{font-weight:400;color:var(--muted)}
+.sw{display:flex;gap:10px}
+.sw button{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;font-weight:600;font-size:14px}
+.sw button img{width:40px;height:40px;border-radius:50%}
+.sw button[aria-pressed="true"]{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+.buy{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:24px;padding:17px;border-radius:14px;background:var(--wa);color:#fff;font-weight:700;font-size:17px;text-decoration:none;transition:filter .15s}
+.buy:hover{filter:brightness(1.06)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:12.5px;line-height:1.35;text-align:center;color:var(--muted)}
+.trust b{display:block;color:var(--ink);font-size:13px}
+.acc{margin-top:22px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:600;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details>div{padding:0 0 16px;color:var(--muted);font-size:15px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+dt{color:var(--ink)}
+
+/* story strip */
+.story{background:var(--green-deep);color:#fff}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px;padding-top:56px;padding-bottom:56px}
+.story video,.story img{border-radius:20px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.story h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.6vw,42px);line-height:1.1;margin-bottom:14px}
+.story h2 em{font-style:italic;color:var(--gold-l)}
+.story p{opacity:.85;font-size:17px;max-width:460px}
+
+/* lookbook */
+.look{padding:56px 0}
+.look h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3vw,36px);margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.grid .tall{grid-row:span 2}.grid .wide{grid-column:span 2}
+.note{color:var(--muted);font-size:12px;margin-top:12px}
+
+footer{border-top:1px solid var(--line);padding:28px 0 100px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+
+/* sticky bar: whenever the main button is off-screen (below the fold on phones, or scrolled past) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+.bar.show{transform:none}
+.bar{padding-bottom:env(safe-area-inset-bottom)}
+.bar .wrap{display:flex;align-items:center;gap:14px;height:70px}
+.bar img{width:44px;height:44px;border-radius:50%}
+.bar .p{line-height:1.2;white-space:nowrap}
+.bar .p b{display:block;font-size:17px}
+.bar .p span{font-size:12px;color:var(--muted)}
+.bar .buy{margin:0 0 0 auto;width:auto;flex:0 1 300px;padding:13px 18px;font-size:15px}
+
+@media (max-width:860px){
+  .store{grid-template-columns:1fr;gap:18px;padding:16px 0 40px}
+  .store>*{padding:0 16px}
+  .gallery{padding:0}
+  .slides{border-radius:16px;aspect-ratio:1/1}
+  .nav,.thumbs{display:none}
+  .info{position:static}
+  .tagline{padding:0 16px}
+  .story .wrap{grid-template-columns:1fr;gap:24px;padding-top:40px;padding-bottom:40px}
+  .grid{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .bar .p span{display:none}
+}
+.bar .buy{white-space:nowrap}
+@media (max-width:400px){ .bar img{display:none} .bar .wrap{gap:10px} .bar .buy{font-size:14px;padding:13px 12px} }
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.story video{display:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#">MIQAT</a>
+  <a class="hwa js-wa" href="https://wa.me/77074381883" target="_blank" rel="noopener">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>
+    WhatsApp</a>
+</div></header>
+
+<main>
+  <section class="wrap store">
+    <p class="tagline">Носи частичку <em>Аль-Харама</em> всегда с собой</p>
+    <div>
+      <div class="gallery">
+        <div class="slides" id="slides" aria-label="Фото часов"></div>
+        <button class="nav prev" type="button" aria-label="Предыдущее фото">‹</button>
+        <button class="nav next" type="button" aria-label="Следующее фото">›</button>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+    </div>
+
+    <div class="info">
+      <span class="kicker">Лимитированная серия · всего 100 штук</span>
+      <h1>Часы MIQAT</h1>
+      <p class="lead">Циферблат как у часов на башне над Каабой: золотые метки, башня и полумесяц. На крышке — координаты Каабы.</p>
+
+      <div class="price"><b>64 990 ₸</b><s>74 990 ₸</s><span class="tag">−10 000 ₸</span></div>
+      <p class="split">Цена первой серии</p>
+
+      <div class="opt">
+        <div class="opt-l">Циферблат: <span id="c-name">зелёный</span></div>
+        <div class="sw">
+          <button type="button" data-c="emerald" aria-pressed="true"><img src="img/1-dial-emerald.svg" alt="">Зелёный</button>
+          <button type="button" data-c="ivory" aria-pressed="false"><img src="img/2-dial-ivory.svg" alt="">Белый</button>
+        </div>
+      </div>
+
+      <a class="buy js-wa" id="buy" href="https://wa.me/77074381883" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>
+        Заказать в WhatsApp
+      </a>
+
+      <div class="trust">
+        <div><b>100 штук</b>лимитированная серия</div>
+        <div><b>Доставка</b>бесплатно по Казахстану</div>
+        <div><b>Гарантия</b>1 год и подарочная коробка</div>
+      </div>
+
+      <div class="acc">
+        <details open><summary>Характеристики</summary><div><dl>
+          <dt>Корпус</dt><dd>сталь 316L, 40 мм, золотистый безель</dd>
+          <dt>Механизм</dt><dd>японский кварц Miyota, дата</dd>
+          <dt>Стекло</dt><dd>сапфировое</dd>
+          <dt>Браслет</dt><dd>сталь, двухцветный</dd>
+          <dt>Вода</dt><dd>5 ATM — можно делать вуду</dd>
+        </dl></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="wrap">
+      <video autoplay muted loop playsinline preload="metadata" poster="img/ai/hero-wide.jpg" aria-label="Часы MIQAT на руке на фоне Каабы и часовой башни"><source src="img/ai/hero-wide.mp4" type="video/mp4"></video>
+      <div>
+        <h2>Часы, которые <em>видит весь хадж</em></h2>
+        <p>Над Масджид аль-Харам стоят самые большие часы в мире — по ним сверяют время намаза миллионы паломников. MIQAT повторяет их циферблат, чтобы частичка Мекки была с вами каждый день.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="look">
+    <div class="wrap">
+      <h2>Детали</h2>
+      <div class="grid" id="look"></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 MIQAT · Алматы</span><a class="js-wa" href="https://wa.me/77074381883" target="_blank" rel="noopener">WhatsApp +7 707 438 1883</a></div></footer>
+
+<div class="bar" id="bar" aria-hidden="true"><div class="wrap">
+  <img id="bar-img" src="img/1-dial-emerald.svg" alt="">
+  <div class="p"><b>64 990 ₸</b><span>MIQAT · <span id="bar-c">зелёный</span></span></div>
+  <a class="buy js-wa" href="https://wa.me/77074381883" target="_blank" rel="noopener" tabindex="-1">Заказать в WhatsApp</a>
+</div></div>
+
+<script>
+const PHONE = '77074381883';
+const P = 'img/ai/';
+const C = {
+  emerald:{name:'зелёный', dial:'img/1-dial-emerald.svg', photos:['product-emerald','hero-tall','macro-emerald','wrist-emerald','flatlay-emerald','crown','gift']},
+  ivory:{name:'белый', dial:'img/2-dial-ivory.svg', photos:['product-ivory','macro-ivory','wrist-ivory','flatlay-ivory','mosque-ivory','gift-ivory']}
+};
+const LOOK = [['duo','wide'],['macro-emerald','tall'],['macro-ivory','tall'],['flatlay-emerald','wide'],['box-closed',''],['gift',''],['flatlay-ivory',''],['gift-ivory','']];
+let cur = 'emerald';
+const slides = document.getElementById('slides'), dots = document.getElementById('dots'), thumbs = document.getElementById('thumbs');
+const src = n => P + n + '.jpg';
+
+function render(){
+  const c = C[cur];
+  slides.innerHTML = c.photos.map((n,i) => `<img src="${src(n)}" alt="Часы MIQAT, ${c.name} циферблат, фото ${i+1}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>`).join('');
+  dots.innerHTML = c.photos.map(() => '<i></i>').join('');
+  thumbs.innerHTML = c.photos.map((n,i) => `<button type="button" aria-label="Фото ${i+1}"><img src="${src(n)}" alt="" loading="lazy"></button>`).join('');
+  thumbs.querySelectorAll('button').forEach((b,i) => b.onclick = () => go(i));
+  slides.scrollLeft = 0; mark(0);
+  document.getElementById('c-name').textContent = c.name;
+  document.getElementById('bar-c').textContent = c.name;
+  document.getElementById('bar-img').src = c.dial;
+  const href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent('Ассаляму алейкум! Хочу заказать часы MIQAT, циферблат: ' + c.name + '.');
+  document.querySelectorAll('.js-wa').forEach(a => a.href = href);
+}
+function mark(i){
+  dots.querySelectorAll('i').forEach((d,k) => d.classList.toggle('on', k === i));
+  thumbs.querySelectorAll('button').forEach((b,k) => b.classList.toggle('on', k === i));
+}
+function go(i){ const n = C[cur].photos.length; i = (i + n) % n; slides.scrollTo({left: i * slides.clientWidth, behavior:'smooth'}); mark(i); }
+const idx = () => Math.round(slides.scrollLeft / slides.clientWidth);
+slides.addEventListener('scroll', () => mark(idx()), {passive:true});
+document.querySelector('.nav.prev').onclick = () => go(idx() - 1);
+document.querySelector('.nav.next').onclick = () => go(idx() + 1);
+document.querySelectorAll('.sw button').forEach(b => b.onclick = () => {
+  cur = b.dataset.c;
+  document.querySelectorAll('.sw button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+document.getElementById('look').innerHTML = LOOK.map(([n,cls]) => `<img class="${cls}" src="${src(n)}" alt="Часы MIQAT в жизни" loading="lazy">`).join('');
+render();
+
+const bar = document.getElementById('bar');
+const mainBuy = document.getElementById('buy');
+function checkBar(){
+  const r = mainBuy.getBoundingClientRect();
+  const show = r.bottom < 0 || r.top > innerHeight;
+  bar.classList.toggle('show', show); bar.setAttribute('aria-hidden', !show);
+}
+addEventListener('scroll', checkBar, {passive:true}); addEventListener('resize', checkBar); checkBar();
+</script>
+</body>
+</html>

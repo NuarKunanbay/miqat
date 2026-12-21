@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="900" height="900">
+<circle cx="180" cy="180" r="180" fill="#C7CBD0"/>
+<circle cx="180" cy="180" r="168" fill="none" stroke="#3A3D42" stroke-width="1.5"/>
+<circle cx="180" cy="180" r="122" fill="none" stroke="#3A3D42" stroke-width="1"/>
+<defs><path id="cb-top" d="M 46,180 A 134,134 0 0 1 314,180"/><path id="cb-bot" d="M 34,180 A 146,146 0 0 0 326,180"/></defs>
+<text font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#3A3D42" text-anchor="middle"><textPath href="#cb-top" startOffset="50%">MIQAT  ·  21.4225° N  39.8262° E</textPath></text>
+<text font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#3A3D42" text-anchor="middle"><textPath href="#cb-bot" startOffset="50%">STAINLESS STEEL  ·  3 ATM  ·  JAPAN MOVT</textPath></text>
+<g transform="translate(180,184) scale(0.72) translate(-180,-175)"><path fill="#3A3D42" d="M174 40 a12 12 0 1 0 12 0 a9 9 0 1 1 -12 0z"/><polygon fill="#3A3D42" points="179,54 181,54 183,100 177,100"/><polygon fill="#3A3D42" points="172,100 188,100 197,128 163,128"/><polygon fill="#3A3D42" points="163,128 197,128 203,150 157,150"/><rect fill="#3A3D42" x="155" y="150" width="50" height="52"/><circle cx="180" cy="176" r="17" fill="#C7CBD0"/><polygon fill="#3A3D42" points="160,202 200,202 205,300 155,300"/><rect fill="#3A3D42" x="145" y="232" width="70" height="68"/><rect fill="#3A3D42" x="122" y="262" width="14" height="38"/><rect fill="#3A3D42" x="224" y="262" width="14" height="38"/><rect fill="#3A3D42" x="118" y="298" width="124" height="12"/></g>
+</svg>
