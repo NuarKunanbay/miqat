@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAF8F3">
 <title>MIQAT — часы с циферблатом Мекки</title>
-<meta name="description" content="Носи частичку Аль-Харама всегда с собой. Часы MIQAT с циферблатом, как у часов на башне над Каабой. 64 990 ₸.">
+<meta name="description" content="MIQAT Founding Edition — 100 нумерованных часов с циферблатом, как у часов на башне над Каабой. Запись без предоплаты, выпуск весной 2027.">
 <meta property="og:title" content="MIQAT — носи частичку Аль-Харама всегда с собой">
-<meta property="og:description" content="Часы с циферблатом, как у часов на башне над Каабой. Первая партия — 100 штук.">
+<meta property="og:description" content="Founding Edition: 100 нумерованных часов. Запишитесь без предоплаты — выпуск весной 2027.">
 <meta property="og:image" content="https://nuarkunanbay.github.io/miqat/img/ai/hero-wide.jpg">
 <meta property="og:url" content="https://nuarkunanbay.github.io/miqat/">
 <meta name="twitter:card" content="summary_large_image">
@@ -100,6 +100,21 @@ dt{color:var(--ink)}
 .grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}
 .grid .tall{grid-row:span 2}.grid .wide{grid-column:span 2}
 .note{color:var(--muted);font-size:12px;margin-top:12px}
+.cap{position:absolute;left:12px;top:12px;z-index:2;font-size:11.5px;font-weight:600;color:#fff;background:rgba(7,56,38,.72);backdrop-filter:blur(6px);padding:5px 10px;border-radius:999px;pointer-events:none}
+.fe{font-size:13px;color:var(--muted);margin-top:10px}
+.fe b{color:var(--ink)}
+/* roadmap */
+.road{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.road h2,.faq h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3vw,36px);margin-bottom:8px}
+.road .sub{color:var(--muted);margin-bottom:28px;max-width:620px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.steps li{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--paper)}
+.steps li.done{border-color:var(--green);background:#F1F6F2}
+.steps small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{font-size:14px;color:var(--muted)}
+.faq{padding:56px 0 24px}
+.faq .acc{max-width:760px}
 
 footer{border-top:1px solid var(--line);padding:28px 0 100px;font-size:13px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
@@ -126,6 +141,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   .tagline{padding:0 16px}
   .story .wrap{grid-template-columns:1fr;gap:24px;padding-top:40px;padding-bottom:40px}
   .grid{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .steps{grid-template-columns:1fr 1fr}
   .bar .p span{display:none}
 }
 .bar .buy{white-space:nowrap}
@@ -147,7 +163,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <p class="tagline">Носи частичку <em>Аль-Харама</em> всегда с собой</p>
     <div>
       <div class="gallery">
-        <div class="slides" id="slides" aria-label="Фото часов"></div>
+        <div class="slides" id="slides" aria-label="Визуализации часов"></div>
+        <span class="cap">Концепт-визуализация</span>
         <button class="nav prev" type="button" aria-label="Предыдущее фото">‹</button>
         <button class="nav next" type="button" aria-label="Следующее фото">›</button>
         <div class="dots" id="dots" aria-hidden="true"></div>
@@ -156,12 +173,12 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     </div>
 
     <div class="info">
-      <span class="kicker">Лимитированная серия · всего 100 штук</span>
+      <span class="kicker">Founding Edition · № 001–100</span>
       <h1>Часы MIQAT</h1>
       <p class="lead">Циферблат как у часов на башне над Каабой: золотые метки, башня и полумесяц. На крышке — координаты Каабы.</p>
 
-      <div class="price"><b>64 990 ₸</b><s>74 990 ₸</s><span class="tag">−10 000 ₸</span></div>
-      <p class="split">Цена первой серии</p>
+      <div class="price"><b>64 990 ₸</b><s>74 990 ₸</s><span class="tag">цена основателя</span></div>
+      <p class="split">После выпуска — 74 990 ₸. Цена фиксируется при записи.</p>
 
       <div class="opt">
         <div class="opt-l">Циферблат: <span id="c-name">зелёный</span></div>
@@ -173,23 +190,24 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 
       <a class="buy js-wa" id="buy" href="https://wa.me/77074381883" target="_blank" rel="noopener">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>
-        Заказать в WhatsApp
+        Забронировать в WhatsApp
       </a>
+      <p class="fe"><b>Без предоплаты.</b> Оплата — когда мы покажем вам фото и видео готового серийного образца. Передумали — просто напишите.</p>
 
       <div class="trust">
-        <div><b>100 штук</b>лимитированная серия</div>
-        <div><b>Доставка</b>бесплатно по Казахстану</div>
+        <div><b>100 штук</b>первая серия, больше не повторится</div>
+        <div><b>Весна 2027</b>выпуск и бесплатная доставка по КЗ</div>
         <div><b>Гарантия</b>1 год и подарочная коробка</div>
       </div>
 
       <div class="acc">
-        <details open><summary>Характеристики</summary><div><dl>
+        <details open><summary>Планируемые характеристики</summary><div><dl>
           <dt>Корпус</dt><dd>сталь 316L, 40 мм, золотистый безель</dd>
           <dt>Механизм</dt><dd>японский кварц Miyota, дата</dd>
           <dt>Стекло</dt><dd>сапфировое</dd>
           <dt>Браслет</dt><dd>сталь, двухцветный</dd>
           <dt>Вода</dt><dd>5 ATM — можно делать вуду</dd>
-        </dl></div></details>
+        </dl><p class="note">Финальные характеристики подтвердим после утверждения образца.</p></div></details>
       </div>
     </div>
   </section>
@@ -208,6 +226,32 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <div class="wrap">
       <h2>Детали</h2>
       <div class="grid" id="look"></div>
+      <p class="note">Все изображения — компьютерная визуализация дизайна. Фото настоящих образцов появятся здесь, как только они приедут.</p>
+    </div>
+  </section>
+
+  <section class="road">
+    <div class="wrap">
+      <h2>Путь первой серии</h2>
+      <p class="sub">Мы делаем часы с нуля — свой циферблат, свои стрелки, гравировка на крышке. Показываем каждый шаг открыто.</p>
+      <ol class="steps">
+        <li class="done"><small>Декабрь 2026 ✓</small><b>Дизайн готов</b><span>Циферблат, крышка, заводная головка и коробка</span></li>
+        <li><small>Январь–февраль</small><b>Образцы</b><span>Фабрика делает первые образцы, проверяем каждую деталь</span></li>
+        <li><small>Март–апрель</small><b>Серия 100 штук</b><span>Производство и контроль качества</span></li>
+        <li><small>Весна 2027</small><b>Доставка</b><span>Часы приходят к тем, кто записался первым</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Вопросы</h2>
+      <div class="acc">
+        <details><summary>Почему нельзя купить прямо сейчас?</summary><div>Часы ещё производятся. Мы не продаём то, чего нет на руках: вы бронируете номер из первой сотни, а платите, только когда серийный образец готов.</div></details>
+        <details><summary>Нужно ли платить сейчас?</summary><div>Нет. Запись бесплатная и ни к чему не обязывает. Цена 64 990 ₸ закрепляется за вами.</div></details>
+        <details><summary>Почему на сайте не фото?</summary><div>Сейчас это визуализации финального дизайна. Как только приедут образцы, заменим их на настоящие фото и видео и пришлём вам первыми.</div></details>
+        <details><summary>Когда я получу часы?</summary><div>Планируем весну 2027. Если сроки сдвинутся, напишем заранее — и вы сможете отменить запись.</div></details>
+      </div>
     </div>
   </section>
 </main>
@@ -217,7 +261,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <div class="bar" id="bar" aria-hidden="true"><div class="wrap">
   <img id="bar-img" src="img/1-dial-emerald.svg" alt="">
   <div class="p"><b>64 990 ₸</b><span>MIQAT · <span id="bar-c">зелёный</span></span></div>
-  <a class="buy js-wa" href="https://wa.me/77074381883" target="_blank" rel="noopener" tabindex="-1">Заказать в WhatsApp</a>
+  <a class="buy js-wa" href="https://wa.me/77074381883" target="_blank" rel="noopener" tabindex="-1">Забронировать</a>
 </div></div>
 
 <script>
@@ -234,7 +278,7 @@ const src = n => P + n + '.jpg';
 
 function render(){
   const c = C[cur];
-  slides.innerHTML = c.photos.map((n,i) => `<img src="${src(n)}" alt="Часы MIQAT, ${c.name} циферблат, фото ${i+1}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>`).join('');
+  slides.innerHTML = c.photos.map((n,i) => `<img src="${src(n)}" alt="Визуализация часов MIQAT, ${c.name} циферблат, ${i+1}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>`).join('');
   dots.innerHTML = c.photos.map(() => '<i></i>').join('');
   thumbs.innerHTML = c.photos.map((n,i) => `<button type="button" aria-label="Фото ${i+1}"><img src="${src(n)}" alt="" loading="lazy"></button>`).join('');
   thumbs.querySelectorAll('button').forEach((b,i) => b.onclick = () => go(i));
@@ -242,7 +286,7 @@ function render(){
   document.getElementById('c-name').textContent = c.name;
   document.getElementById('bar-c').textContent = c.name;
   document.getElementById('bar-img').src = c.dial;
-  const href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent('Ассаляму алейкум! Хочу заказать часы MIQAT, циферблат: ' + c.name + '.');
+  const href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent('Ассаляму алейкум! Хочу забронировать MIQAT Founding Edition, циферблат: ' + c.name + '.');
   document.querySelectorAll('.js-wa').forEach(a => a.href = href);
 }
 function mark(i){
@@ -259,7 +303,7 @@ document.querySelectorAll('.sw button').forEach(b => b.onclick = () => {
   document.querySelectorAll('.sw button').forEach(x => x.setAttribute('aria-pressed', x === b));
   render();
 });
-document.getElementById('look').innerHTML = LOOK.map(([n,cls]) => `<img class="${cls}" src="${src(n)}" alt="Часы MIQAT в жизни" loading="lazy">`).join('');
+document.getElementById('look').innerHTML = LOOK.map(([n,cls]) => `<img class="${cls}" src="${src(n)}" alt="Визуализация часов MIQAT" loading="lazy">`).join('');
 render();
 
 const bar = document.getElementById('bar');
